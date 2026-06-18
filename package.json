@@ -1,0 +1,40 @@
+{
+  "name": "trustguard-sdk",
+  "version": "1.0.0",
+  "description": "Advanced Trust & Risk Detection SDK with AI-powered fraud prevention",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "test": "jest",
+    "dev": "ts-node src/index.ts"
+  },
+  "keywords": [
+    "fraud-detection",
+    "risk-engine",
+    "trust-score",
+    "banking",
+    "security"
+  ],
+  "author": "TrustGuard",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "crypto-js": "^4.2.0",
+    "date-fns": "^2.30.0",
+    "dotenv": "^16.3.1",
+    "faiss-node": "^0.5.1",
+    "node-fetch": "^2.7.0",
+    "uuid": "^9.0.0",
+    "winston": "^3.11.0"
+  },
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.1",
+    "@types/jest": "^29.5.11",
+    "@types/node": "^20.19.43",
+    "@types/uuid": "^9.0.7",
+    "jest": "^29.7.0",
+    "ts-node": "^10.9.1",
+    "typescript": "^5.3.2"
+  }
+}
